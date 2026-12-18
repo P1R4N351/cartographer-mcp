@@ -111,3 +111,11 @@ against the counts Cartographer recorded in its own state.
 `mutate.py` breaks the server one line at a time in a scratch copy and reports
 whether the suite noticed, with the tests that failed. A fault of the harness
 is reported as `SETUP-ERROR`, never as a verdict about the server.
+
+## Support
+
+If this work is useful to you, donations are gratefully accepted.
+They are voluntary, unlock nothing, and go to this repository's maintainers (PiSCES).
+
+- Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
